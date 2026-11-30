@@ -4,16 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MobileHub - Premium Smartphones</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<title>ROYAL MOTORS | Luxury Car Showroom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
 }
 
 html {
@@ -21,481 +21,604 @@ html {
 }
 
 body {
-    background: #f7f8fc;
-    color: #20243a;
+    background: #f8f6f1;
+    color: #191919;
+    font-family: 'DM Sans', sans-serif;
 }
 
+:root {
+    --gold: #bd9655;
+    --black: #151515;
+    --cream: #f8f6f1;
+    --grey: #777;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+
 header {
-    background: #fff;
-    padding: 18px 7%;
+    height: 85px;
+    background: #151515;
+    color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0 7%;
     position: sticky;
     top: 0;
-    z-index: 100;
-    box-shadow: 0 2px 15px #0000000b;
+    z-index: 1000;
 }
 
 .logo {
+    font-family: 'Playfair Display', serif;
     font-size: 27px;
-    font-weight: 800;
-    color: #6246ea;
+    letter-spacing: 3px;
+    color: var(--gold);
+    font-weight: bold;
 }
 
 .logo span {
-    color: #20243a;
+    display: block;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+    text-align: center;
 }
 
 nav {
     display: flex;
-    gap: 28px;
+    gap: 30px;
 }
 
 nav a {
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ddd;
+    transition: .3s;
 }
 
 nav a:hover {
-    color: #6246ea;
+    color: var(--gold);
 }
 
-.header-right {
-    display: flex;
-    gap: 15px;
-    align-items: center;
-}
-
-.cart-btn {
-    background: #6246ea;
-    color: white;
-    padding: 10px 18px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: 600;
-}
-
-.menu-btn {
+.menu {
     display: none;
-    font-size: 25px;
-    border: none;
     background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
     cursor: pointer;
 }
+
+/* HERO */
 
 .hero {
-    margin: 30px 7%;
-    padding: 65px 7%;
-    min-height: 390px;
-    border-radius: 20px;
-    background: linear-gradient(110deg, #21144f, #6246ea);
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.15)),
+    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800')
+    center/cover;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    padding: 80px 9%;
     color: white;
-    overflow: hidden;
 }
 
 .hero-content {
-    max-width: 520px;
+    max-width: 620px;
+}
+
+.hero-label {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: 43px;
-    line-height: 1.25;
-    margin-bottom: 18px;
+    font-size: clamp(45px, 6vw, 78px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
 }
 
 .hero p {
-    color: #ded9ff;
-    margin-bottom: 25px;
-    line-height: 1.8;
+    color: #ddd;
+    line-height: 1.9;
+    max-width: 490px;
+    font-size: 14px;
+    margin-bottom: 35px;
 }
 
-.hero button {
-    background: #fff;
-    color: #6246ea;
-    padding: 13px 25px;
-    border: none;
-    border-radius: 7px;
-    font-weight: 700;
+.gold-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: var(--gold);
+    color: #151515;
+    border: 1px solid var(--gold);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
     cursor: pointer;
+    transition: .3s;
 }
 
-.hero img {
-    width: 280px;
-    max-width: 40%;
-    filter: drop-shadow(0 15px 20px #0005);
+.gold-btn:hover {
+    background: transparent;
+    color: var(--gold);
 }
+
+/* COMMON */
 
 section {
-    padding: 35px 7%;
+    padding: 90px 8%;
 }
 
-.section-heading {
+.heading {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 
-.section-heading h2 {
-    font-size: 30px;
-    margin-bottom: 8px;
+.heading small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
 }
 
-.section-heading p {
-    color: #777;
+.heading h2 {
+    font-size: 43px;
+    margin: 15px 0;
+}
+
+.heading p {
+    color: var(--grey);
     font-size: 14px;
 }
 
-.categories {
+/* BRANDS */
+
+.brands {
+    background: white;
+}
+
+.brand-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 20px;
 }
 
-.category {
-    background: white;
+.brand {
+    border: 1px solid #e9e4dc;
+    padding: 30px 10px;
     text-align: center;
-    padding: 25px 15px;
-    border-radius: 13px;
-    transition: .3s;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
     cursor: pointer;
-}
-
-.category:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 25px #00000010;
-}
-
-.category .emoji {
-    font-size: 42px;
-    margin-bottom: 10px;
-}
-
-.category h3 {
-    font-size: 15px;
-}
-
-.search-box {
-    max-width: 500px;
-    margin: 0 auto 30px;
-    display: flex;
-    background: white;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-.search-box input {
-    width: 100%;
-    padding: 13px;
-    border: none;
-    outline: none;
-    font-size: 14px;
-}
-
-.search-box button {
-    padding: 0 20px;
-    background: #6246ea;
-    color: white;
-    border: none;
-    cursor: pointer;
-}
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
-}
-
-.product {
-    background: white;
-    border-radius: 13px;
-    padding: 18px;
     transition: .3s;
-    box-shadow: 0 3px 15px #00000008;
 }
 
-.product:hover {
+.brand:hover {
+    border-color: var(--gold);
+    color: var(--gold);
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px #00000012;
 }
 
-.product img {
+/* CARS */
+
+.cars {
+    background: var(--cream);
+}
+
+.search-area {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.search-area input,
+.search-area select {
+    padding: 13px 17px;
+    border: 1px solid #ddd;
+    background: white;
+    outline: none;
+    min-width: 190px;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background: white;
+    transition: .3s;
+    border: 1px solid #eee;
+}
+
+.car-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px #00000012;
+}
+
+.car-card img {
     width: 100%;
-    height: 190px;
-    object-fit: contain;
-    margin-bottom: 15px;
+    height: 220px;
+    object-fit: cover;
 }
 
-.product h3 {
-    font-size: 16px;
-    margin-bottom: 7px;
+.car-info {
+    padding: 24px;
 }
 
-.product p {
-    color: #888;
+.car-info small {
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+.car-info h3 {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.car-info p {
+    color: var(--grey);
     font-size: 12px;
-    margin-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+.car-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 17px;
 }
 
 .price {
-    font-size: 19px;
-    font-weight: 700;
-    color: #6246ea;
+    font-size: 17px;
+    font-weight: bold;
+    color: var(--gold);
 }
 
-.old-price {
-    color: #aaa;
-    text-decoration: line-through;
-    font-size: 12px;
-    margin-left: 5px;
-}
-
-.product button {
-    width: 100%;
-    padding: 11px;
-    background: #6246ea;
+.details-btn {
+    background: #171717;
+    color: white;
     border: none;
-    border-radius: 7px;
-    color: white;
-    margin-top: 13px;
+    padding: 10px 15px;
     cursor: pointer;
-    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 1px;
 }
 
-.product button:hover {
-    background: #4830c9;
+.details-btn:hover {
+    background: var(--gold);
+    color: black;
 }
 
-.offer {
-    margin: 35px 7%;
-    padding: 40px;
-    background: #eae6ff;
-    border-radius: 15px;
-    text-align: center;
-}
+/* EXPERIENCE */
 
-.offer h2 {
-    color: #6246ea;
-    font-size: 27px;
-    margin-bottom: 10px;
-}
-
-.offer p {
-    color: #555;
-}
-
-.about-content {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-.about-content img {
-    width: 45%;
-    border-radius: 15px;
-}
-
-.about-text h2 {
-    font-size: 29px;
-    margin-bottom: 15px;
-}
-
-.about-text p {
-    color: #777;
-    line-height: 1.9;
-    font-size: 14px;
-}
-
-.contact {
-    background: white;
-    border-radius: 15px;
-    text-align: center;
-}
-
-.contact p {
-    margin: 12px 0;
-    color: #777;
-}
-
-footer {
-    background: #21144f;
+.experience {
+    background: #171717;
     color: white;
-    padding: 35px 7%;
-    text-align: center;
-    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
 }
 
-footer p {
-    color: #c9c1e9;
-    font-size: 13px;
-    margin-top: 10px;
+.experience img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
 }
 
-.cart-panel {
-    position: fixed;
-    top: 0;
-    right: -400px;
-    width: 350px;
-    max-width: 90%;
-    height: 100vh;
-    background: white;
-    z-index: 200;
-    padding: 25px;
-    box-shadow: -5px 0 20px #0002;
-    transition: .3s;
-    overflow-y: auto;
+.experience-text small {
+    color: var(--gold);
+    letter-spacing: 4px;
 }
 
-.cart-panel.active {
-    right: 0;
+.experience-text h2 {
+    font-size: 43px;
+    margin: 20px 0;
 }
 
-.cart-header {
-    display: flex;
-    justify-content: space-between;
+.experience-text p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 2;
     margin-bottom: 25px;
 }
 
-.cart-header button {
-    border: none;
-    background: none;
-    font-size: 25px;
-    cursor: pointer;
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
-.cart-item {
-    border-bottom: 1px solid #eee;
-    padding: 15px 0;
+.service {
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #e5dfd5;
+    background: white;
+    transition: .3s;
+}
+
+.service:hover {
+    border-color: var(--gold);
+}
+
+.service .icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.service h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service p {
+    color: var(--grey);
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #eeeae2;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #777;
+    margin: 20px 0;
     font-size: 14px;
 }
 
-.cart-item button {
-    margin-top: 7px;
-    color: red;
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-family: inherit;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+    background: #151515;
+    color: white;
+    padding: 60px 8% 25px;
+    text-align: center;
+}
+
+footer .logo {
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 12px;
+    margin: 12px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #ccc;
+    font-size: 12px;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    margin-top: 30px;
+}
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #000b;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    max-width: 450px;
+    width: 100%;
+    padding: 30px;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.modal-content h2 {
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    color: #777;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
     border: none;
     background: none;
+    font-size: 27px;
     cursor: pointer;
 }
 
-.cart-total {
-    margin-top: 20px;
-    font-size: 19px;
-    font-weight: 700;
-}
-
-.checkout {
-    width: 100%;
-    padding: 13px;
-    margin-top: 15px;
-    background: #6246ea;
-    color: white;
-    border: none;
-    border-radius: 7px;
-    cursor: pointer;
-}
-
-.empty {
-    color: #888;
-    text-align: center;
-    padding: 20px 0;
-}
+/* RESPONSIVE */
 
 @media(max-width: 900px) {
-    .products {
+    .car-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .categories {
-        grid-template-columns: repeat(2, 1fr);
+    .brand-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    .hero h1 {
-        font-size: 34px;
+    .experience {
+        grid-template-columns: 1fr;
     }
 }
 
 @media(max-width: 600px) {
     header {
-        padding: 15px 5%;
-    }
-
-    nav {
-        display: none;
-        position: absolute;
-        top: 65px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 20px;
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    nav.show {
-        display: flex;
-    }
-
-    .menu-btn {
-        display: block;
+        padding: 0 5%;
+        height: 75px;
     }
 
     .logo {
         font-size: 22px;
     }
 
-    .hero {
-        margin: 20px 4%;
-        padding: 35px 22px;
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #151515;
+        padding: 25px;
         flex-direction: column;
-        text-align: center;
+        gap: 22px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 60px 7%;
+        background-position: center;
     }
 
     .hero h1 {
-        font-size: 30px;
-    }
-
-    .hero img {
-        max-width: 75%;
-        margin-top: 25px;
+        font-size: 48px;
     }
 
     section {
-        padding: 30px 5%;
+        padding: 65px 6%;
     }
 
-    .products {
-        gap: 12px;
+    .heading h2 {
+        font-size: 34px;
     }
 
-    .product {
-        padding: 12px;
+    .brand-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .product img {
-        height: 135px;
+    .car-grid {
+        grid-template-columns: 1fr;
     }
 
-    .product h3 {
-        font-size: 13px;
+    .service-grid {
+        grid-template-columns: 1fr;
     }
 
-    .about-content {
-        flex-direction: column;
+    .contact-grid {
+        grid-template-columns: 1fr;
     }
 
-    .about-content img {
-        width: 100%;
+    .experience-text h2 {
+        font-size: 34px;
     }
 
-    .offer {
-        margin: 20px 5%;
-        padding: 30px 15px;
+    .experience img {
+        height: 280px;
     }
 }
 </style>
@@ -503,309 +626,482 @@ footer p {
 
 <body>
 
-<header>
-    <div class="logo">Mobile<span>Hub.</span></div>
+<!-- HEADER -->
 
-    <nav id="navbar">
+<header>
+    <a href="#home" class="logo">
+        ROYAL MOTORS
+        <span>THE ART OF AUTOMOBILES</span>
+    </a>
+
+    <nav id="nav">
         <a href="#home">Home</a>
-        <a href="#categories">Categories</a>
-        <a href="#products">Mobiles</a>
+        <a href="#brands">Brands</a>
+        <a href="#cars">Collection</a>
         <a href="#about">About</a>
+        <a href="#services">Services</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <div class="header-right">
-        <button class="cart-btn" onclick="toggleCart()">
-            🛒 Cart (<span id="cart-count">0</span>)
-        </button>
-        <button class="menu-btn" onclick="toggleMenu()">☰</button>
-    </div>
+    <button class="menu" onclick="toggleMenu()">☰</button>
 </header>
 
-<!-- HOME -->
-<div class="hero" id="home">
+<!-- HERO -->
+
+<section class="hero" id="home">
     <div class="hero-content">
-        <h1>Discover Your Next Smartphone</h1>
-        <p>Explore the latest smartphones with powerful performance, amazing cameras and exciting offers.</p>
-        <button onclick="document.getElementById('products').scrollIntoView()">
-            Shop Now →
-        </button>
-    </div>
+        <div class="hero-label">WELCOME TO ROYAL MOTORS</div>
 
-    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500" alt="Premium smartphone">
-</div>
+        <h1>Drive Beyond <span>Ordinary.</span></h1>
 
-<!-- CATEGORIES -->
-<section id="categories">
-    <div class="section-heading">
-        <h2>Shop By Category</h2>
-        <p>Find the perfect smartphone for your needs</p>
-    </div>
+        <p>
+            Discover an exclusive collection of luxury automobiles.
+            Experience exceptional design, outstanding performance
+            and timeless elegance.
+        </p>
 
-    <div class="categories">
-        <div class="category" onclick="filterProducts('Apple')">
-            <div class="emoji">📱</div>
-            <h3>Apple</h3>
-        </div>
-
-        <div class="category" onclick="filterProducts('Samsung')">
-            <div class="emoji">📲</div>
-            <h3>Samsung</h3>
-        </div>
-
-        <div class="category" onclick="filterProducts('OnePlus')">
-            <div class="emoji">⚡</div>
-            <h3>OnePlus</h3>
-        </div>
-
-        <div class="category" onclick="filterProducts('All')">
-            <div class="emoji">🛍️</div>
-            <h3>All Mobiles</h3>
-        </div>
+        <a href="#cars" class="gold-btn">Explore Collection →</a>
     </div>
 </section>
 
-<!-- PRODUCTS -->
-<section id="products">
-    <div class="section-heading">
-        <h2>Featured Smartphones</h2>
-        <p>Explore our latest smartphone collection</p>
+<!-- BRANDS -->
+
+<section class="brands" id="brands">
+    <div class="heading">
+        <small>WORLD CLASS AUTOMOBILES</small>
+        <h2>Our Premium Brands</h2>
+        <p>Explore the world's most prestigious automotive brands.</p>
     </div>
 
-    <div class="search-box">
-        <input type="text" id="search" placeholder="Search your favourite mobile...">
-        <button onclick="searchProducts()">Search</button>
+    <div class="brand-grid">
+        <div class="brand" onclick="filterBrand('Mercedes')">Mercedes-Benz</div>
+        <div class="brand" onclick="filterBrand('BMW')">BMW</div>
+        <div class="brand" onclick="filterBrand('Audi')">Audi</div>
+        <div class="brand" onclick="filterBrand('Porsche')">Porsche</div>
+        <div class="brand" onclick="filterBrand('All')">All Brands</div>
     </div>
-
-    <div class="products" id="product-list"></div>
 </section>
 
-<!-- OFFER -->
-<div class="offer">
-    <h2>Special Smartphone Offers!</h2>
-    <p>Discover amazing deals on selected smartphones. Upgrade your technology today!</p>
-</div>
+<!-- CAR COLLECTION -->
+
+<section class="cars" id="cars">
+    <div class="heading">
+        <small>EXCLUSIVE COLLECTION</small>
+        <h2>Discover Our Cars</h2>
+        <p>Find the automobile that matches your lifestyle.</p>
+    </div>
+
+    <div class="search-area">
+        <input type="text" id="search" placeholder="Search car name...">
+
+        <select id="brandFilter">
+            <option value="All">All Brands</option>
+            <option value="Mercedes">Mercedes-Benz</option>
+            <option value="BMW">BMW</option>
+            <option value="Audi">Audi</option>
+            <option value="Porsche">Porsche</option>
+        </select>
+
+        <button class="gold-btn" onclick="searchCars()">Search</button>
+    </div>
+
+    <div class="car-grid" id="carGrid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900"
+         alt="Luxury sports car">
+
+    <div class="experience-text">
+        <small>THE ROYAL EXPERIENCE</small>
+
+        <h2>More Than Just A Car. It's A Statement.</h2>
+
+        <p>
+            At Royal Motors, we believe that owning a luxury automobile
+            is more than transportation. It is about passion,
+            sophistication and individuality.
+        </p>
+
+        <p>
+            Our curated collection brings together outstanding
+            craftsmanship, modern technology and timeless design.
+        </p>
+
+        <a href="#contact" class="gold-btn">Discover More</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+    <div class="heading">
+        <small>OUR COMMITMENT</small>
+        <h2>Exceptional Services</h2>
+        <p>Personalized services for every automobile enthusiast.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service">
+            <div class="icon">🚘</div>
+            <h3>Car Sales</h3>
+            <p>Explore our curated collection of premium luxury automobiles.</p>
+        </div>
+
+        <div class="service">
+            <div class="icon">🔑</div>
+            <h3>Test Drive</h3>
+            <p>Experience your dream car and discover its performance.</p>
+        </div>
+
+        <div class="service">
+            <div class="icon">🤝</div>
+            <h3>Expert Support</h3>
+            <p>Receive professional assistance throughout your purchase journey.</p>
+        </div>
+
+    </div>
+</section>
 
 <!-- ABOUT -->
-<section id="about">
-    <div class="about-content">
-        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700" alt="Smartphone collection">
 
-        <div class="about-text">
-            <h2>About MobileHub</h2>
-            <p>
-                Welcome to MobileHub, your destination for discovering
-                the latest smartphones. We bring together modern
-                technology, stylish designs and exciting mobile
-                collections in one place.
-            </p>
-            <p>
-                Our goal is to make your smartphone shopping
-                experience simple, enjoyable and convenient.
-            </p>
+<section class="about" id="about">
+    <div class="about-content">
+        <div class="heading">
+            <small>OUR STORY</small>
+            <h2>About Royal Motors</h2>
         </div>
+
+        <p>
+            Royal Motors is a luxury automobile showroom concept
+            created for people who appreciate elegance, innovation
+            and exceptional engineering.
+
+            We showcase premium vehicles from renowned automotive
+            brands and aim to provide an outstanding customer
+            experience through quality, trust and personalized service.
+        </p>
+
+        <a href="#contact" class="gold-btn">Get In Touch</a>
     </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
-    <div class="contact">
-        <div class="section-heading">
-            <h2>Contact Us</h2>
-            <p>We would love to hear from you!</p>
+
+<section class="contact" id="contact">
+    <div class="heading">
+        <small>CONTACT OUR TEAM</small>
+        <h2>Let's Find Your Dream Car</h2>
+        <p>Contact our team for enquiries and showroom appointments.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+            <h3>Visit Our Showroom</h3>
+
+            <p>📍 Location: Tamil Nadu, India</p>
+            <p>📞 Phone: +91 98765 43210</p>
+            <p>✉ Email: info@royalmotors.com</p>
+            <p>🕒 Monday – Saturday: 9 AM – 7 PM</p>
         </div>
 
-        <p>📧 Email: support@mobilehub.com</p>
-        <p>📞 Phone: +91 98765 43210</p>
-        <p>📍 Location: Tamil Nadu, India</p>
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="customerName"
+                   placeholder="Your Full Name" required>
+
+            <input type="email" id="customerEmail"
+                   placeholder="Your Email Address" required>
+
+            <input type="tel" id="customerPhone"
+                   placeholder="Phone Number" required>
+
+            <select id="customerCar" required>
+                <option value="">Select Interested Car</option>
+            </select>
+
+            <textarea id="customerMessage"
+                      placeholder="Your Message"></textarea>
+
+            <button type="submit" class="gold-btn">
+                Send Enquiry →
+            </button>
+
+        </form>
     </div>
 </section>
 
-<footer>
-    <h2>MobileHub.</h2>
-    <p>Your Technology. Your Style. Your Choice.</p>
-    <p>© 2026 MobileHub. All Rights Reserved.</p>
-</footer>
+<!-- FOOTER -->
 
-<!-- SHOPPING CART -->
-<div class="cart-panel" id="cart-panel">
-    <div class="cart-header">
-        <h2>My Cart 🛒</h2>
-        <button onclick="toggleCart()">×</button>
+<footer>
+    <div class="logo">
+        ROYAL MOTORS
+        <span>THE ART OF AUTOMOBILES</span>
     </div>
 
-    <div id="cart-items"></div>
-    <div class="cart-total" id="cart-total">Total: ₹0</div>
-    <button class="checkout" onclick="checkout()">Proceed to Checkout</button>
+    <p>Luxury is not a choice. It's a lifestyle.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#brands">Brands</a>
+        <a href="#cars">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 Royal Motors. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- CAR DETAILS POPUP -->
+
+<div class="modal" id="carModal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+        <img id="modalImage" src="" alt="Car">
+        <h2 id="modalName"></h2>
+        <p id="modalBrand"></p>
+        <p id="modalPrice"></p>
+        <br>
+        <p>Contact our showroom for availability, specifications and test drive enquiries.</p>
+        <br>
+        <a href="#contact" class="gold-btn" onclick="closeModal()">
+            Enquire Now
+        </a>
+    </div>
 </div>
 
 <script>
-const products = [
+
+// CAR COLLECTION
+
+const cars = [
     {
-        name: "iPhone 16",
-        brand: "Apple",
-        price: 69999,
-        old: 79999,
-        image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"
+        name: "Mercedes-Benz S-Class",
+        brand: "Mercedes",
+        price: "₹1.80 Crore",
+        category: "Luxury Sedan",
+        image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700"
     },
     {
-        name: "Samsung Galaxy S25",
-        brand: "Samsung",
-        price: 74999,
-        old: 84999,
-        image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400"
+        name: "BMW 7 Series",
+        brand: "BMW",
+        price: "₹1.82 Crore",
+        category: "Luxury Sedan",
+        image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=700"
     },
     {
-        name: "OnePlus 13",
-        brand: "OnePlus",
-        price: 64999,
-        old: 72999,
-        image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400"
+        name: "Audi A8 L",
+        brand: "Audi",
+        price: "₹1.35 Crore",
+        category: "Luxury Sedan",
+        image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=700"
     },
     {
-        name: "iPhone 15",
-        brand: "Apple",
-        price: 54999,
-        old: 64999,
-        image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"
+        name: "Porsche 911",
+        brand: "Porsche",
+        price: "₹2.00 Crore",
+        category: "Sports Car",
+        image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700"
     },
     {
-        name: "Samsung Galaxy A55",
-        brand: "Samsung",
-        price: 28999,
-        old: 32999,
-        image: "https://images.unsplash.com/photo-1610945264803-c22b62d2a7b3?w=400"
+        name: "BMW M4",
+        brand: "BMW",
+        price: "₹1.55 Crore",
+        category: "Sports Coupe",
+        image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=700"
     },
     {
-        name: "OnePlus 12R",
-        brand: "OnePlus",
-        price: 39999,
-        old: 44999,
-        image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400"
+        name: "Mercedes AMG GT",
+        brand: "Mercedes",
+        price: "₹3.00 Crore",
+        category: "Sports Car",
+        image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700"
     },
     {
-        name: "iPhone 14",
-        brand: "Apple",
-        price: 44999,
-        old: 52999,
-        image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"
+        name: "Audi Q8",
+        brand: "Audi",
+        price: "₹1.10 Crore",
+        category: "Luxury SUV",
+        image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=700"
     },
     {
-        name: "Samsung Galaxy S24",
-        brand: "Samsung",
-        price: 59999,
-        old: 69999,
-        image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400"
+        name: "Porsche Cayenne",
+        brand: "Porsche",
+        price: "₹1.50 Crore",
+        category: "Luxury SUV",
+        image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700"
+    },
+    {
+        name: "BMW X7",
+        brand: "BMW",
+        price: "₹1.30 Crore",
+        category: "Luxury SUV",
+        image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=700"
     }
 ];
 
-let cart = [];
+// DISPLAY CARS
 
-function displayProducts(items) {
-    const container = document.getElementById("product-list");
+function displayCars(list) {
 
-    if (!items.length) {
-        container.innerHTML = "<p>No products found.</p>";
+    const grid = document.getElementById("carGrid");
+
+    if (!list.length) {
+        grid.innerHTML = "<p>No cars found. Try another search.</p>";
         return;
     }
 
-    container.innerHTML = items.map((p) => `
-        <div class="product">
-            <img src="${p.image}" alt="${p.name}">
-            <h3>${p.name}</h3>
-            <p>${p.brand} Smartphone</p>
-            <span class="price">₹${p.price.toLocaleString("en-IN")}</span>
-            <span class="old-price">₹${p.old.toLocaleString("en-IN")}</span>
-            <button onclick="addToCart('${p.name}')">Add to Cart</button>
-        </div>
-    `).join("");
+    grid.innerHTML = list.map((car) => {
+
+        const index = cars.indexOf(car);
+
+        return `
+            <div class="car-card">
+
+                <img src="${car.image}" alt="${car.name}">
+
+                <div class="car-info">
+
+                    <small>${car.brand}</small>
+
+                    <h3>${car.name}</h3>
+
+                    <p>${car.category}</p>
+
+                    <div class="car-bottom">
+
+                        <span class="price">${car.price}</span>
+
+                        <button class="details-btn"
+                            onclick="showDetails(${index})">
+                            VIEW DETAILS
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        `;
+
+    }).join("");
 }
 
-function addToCart(name) {
-    const item = products.find(p => p.name === name);
-    const existing = cart.find(p => p.name === name);
+// SEARCH CARS
 
-    if (existing) {
-        existing.quantity++;
+function searchCars() {
+
+    const search = document.getElementById("search")
+        .value.toLowerCase();
+
+    const brand = document.getElementById("brandFilter").value;
+
+    const filtered = cars.filter(car => {
+
+        const matchesName =
+            car.name.toLowerCase().includes(search);
+
+        const matchesBrand =
+            brand === "All" || car.brand === brand;
+
+        return matchesName && matchesBrand;
+    });
+
+    displayCars(filtered);
+}
+
+// BRAND FILTER
+
+function filterBrand(brand) {
+
+    document.getElementById("brandFilter").value = brand;
+
+    document.getElementById("search").value = "";
+
+    if (brand === "All") {
+        displayCars(cars);
     } else {
-        cart.push({...item, quantity: 1});
+        displayCars(cars.filter(car => car.brand === brand));
     }
 
-    updateCart();
-    alert(name + " added to cart!");
+    document.getElementById("cars").scrollIntoView();
 }
 
-function updateCart() {
-    const container = document.getElementById("cart-items");
-    const count = cart.reduce((sum, item) => sum + item.quantity, 0);
-    const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+// CAR DETAILS
 
-    document.getElementById("cart-count").innerText = count;
-    document.getElementById("cart-total").innerText =
-        "Total: ₹" + total.toLocaleString("en-IN");
+function showDetails(index) {
 
-    if (cart.length === 0) {
-        container.innerHTML = '<p class="empty">Your cart is empty!</p>';
-        return;
-    }
+    const car = cars[index];
 
-    container.innerHTML = cart.map(item => `
-        <div class="cart-item">
-            <strong>${item.name}</strong>
-            <p>₹${item.price.toLocaleString("en-IN")} × ${item.quantity}</p>
-            <button onclick="removeItem('${item.name}')">Remove</button>
-        </div>
-    `).join("");
+    document.getElementById("modalImage").src = car.image;
+    document.getElementById("modalName").innerText = car.name;
+    document.getElementById("modalBrand").innerText =
+        "Brand: " + car.brand + " | " + car.category;
+    document.getElementById("modalPrice").innerText =
+        "Starting Price: " + car.price;
+
+    document.getElementById("carModal").classList.add("active");
 }
 
-function removeItem(name) {
-    cart = cart.filter(item => item.name !== name);
-    updateCart();
+function closeModal() {
+    document.getElementById("carModal").classList.remove("active");
 }
 
-function toggleCart() {
-    document.getElementById("cart-panel").classList.toggle("active");
-}
+// MOBILE MENU
 
 function toggleMenu() {
-    document.getElementById("navbar").classList.toggle("show");
+    document.getElementById("nav").classList.toggle("show");
 }
 
-function searchProducts() {
-    const value = document.getElementById("search").value.toLowerCase();
+document.querySelectorAll("#nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("nav").classList.remove("show");
+    });
+});
 
-    const result = products.filter(p =>
-        p.name.toLowerCase().includes(value) ||
-        p.brand.toLowerCase().includes(value)
-    );
+// LIVE SEARCH
 
-    displayProducts(result);
-}
+document.getElementById("search").addEventListener("input", searchCars);
 
-function filterProducts(brand) {
-    const result = brand === "All"
-        ? products
-        : products.filter(p => p.brand === brand);
+document.getElementById("brandFilter").addEventListener("change", searchCars);
 
-    displayProducts(result);
+// ENQUIRY CAR OPTIONS
 
-    document.getElementById("products").scrollIntoView();
-}
+const carSelect = document.getElementById("customerCar");
 
-function checkout() {
-    if (cart.length === 0) {
-        alert("Your cart is empty!");
-        return;
-    }
+cars.forEach(car => {
+    const option = document.createElement("option");
+    option.value = car.name;
+    option.textContent = car.name;
+    carSelect.appendChild(option);
+});
 
-    alert("Thank you for shopping with MobileHub! This is a demo checkout.");
-}
+// CONTACT FORM
 
-document.getElementById("search").addEventListener("input", searchProducts);
+document.getElementById("contactForm").addEventListener("submit", function(e) {
 
-displayProducts(products);
-updateCart();
+    e.preventDefault();
+
+    const name = document.getElementById("customerName").value;
+
+    alert("Thank you, " + name +
+          "! Your enquiry has been received in this demo.");
+
+    this.reset();
+});
+
+// INITIAL DISPLAY
+
+displayCars(cars);
+
 </script>
 
 </body>
 </html>
+```
